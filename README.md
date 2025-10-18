@@ -1,10 +1,7 @@
-````markdown
 # 🕵️ Passive OSINT Aggregator
 
 A lightweight tool for collecting passive intelligence about a target domain from multiple public sources.  
 Supports integrations with GitHub Code Search and Have I Been Pwned (HIBP) APIs.
-
----
 
 ## ⚙️ Setup Instructions
 
@@ -16,7 +13,6 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ````
 
----
 
 ## 🚀 Usage Examples
 
@@ -44,7 +40,7 @@ python passive_osint.py --domain example.com --hibp-key YOUR_HIBP_KEY
 
 ---
 
-## 📁 Output Files
+## Output Files
 
 After execution, the tool generates:
 
@@ -54,7 +50,3 @@ After execution, the tool generates:
 ---
 
 💡 *Tip: Combine multiple data sources for a more complete OSINT profile of your target!*
-
-```
-
-
